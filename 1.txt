@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Portfolio</h1>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am a B.Tech student passionate about web development.</p>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <div id="projects"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
